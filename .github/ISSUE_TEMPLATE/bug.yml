@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a crash, setup issue, visual glitch or gameplay problem.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Port version and hardware
+      placeholder: "v1.0, PS Vita 2000, firmware 3.65 or Vita3K build number"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the level, controls, rotation, display mode and reduced flashing setting.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Runtime log or reason it is unavailable
+      description: "Tap L during the problem. Attach ux0:data/poly61/runtime.log before restarting. After a restart include runtime.previous.log too. Review for private information. Never upload the game or data pack."
+      placeholder: "Drop logs here or explain why there is no log."
+    validations:
+      required: true

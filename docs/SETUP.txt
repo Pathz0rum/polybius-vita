@@ -1,0 +1,39 @@
+POLYBIUS FOR PS VITA    /    STABLE 1.0
+https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0
+
+Rapid flashing, moving patterns and sudden sounds. Triangle toggles reduced
+flashing before the game starts. It cannot eliminate all risk.
+
+ALREADY PLAYING AN EARLIER BUILD?
+Back up ux0:data/poly61/ to your computer. Install Polybius-1.0-FullTap.vpk
+with VitaShell over the existing app. Keep the data folder. No new import needed.
+
+FIRST INSTALL
+1. Extract this setup ZIP to a folder on your computer. Keep the original
+   Windows game ZIP separate and unopened. Get version 6.1 from
+   https://www.indiexpo.net/en/games/polybius
+2. Install Python 3.9 or newer from https://www.python.org/downloads/
+3. Windows: drag the original POLYBIUS_v6-1.zip onto Import-Windows.cmd.
+   macOS/Linux: put the game ZIP beside import61.py and open a terminal there.
+   Run: python3 import61.py "POLYBIUS_v6-1.zip" private
+   Wait for the success message. Keep private/listing.txt on your computer.
+4. Open VitaShell. Connect by USB or FTP. With USB, open the memory card
+   root on the computer. The root represents ux0: and already contains data.
+   Create a folder named poly61 inside data. Copy private/poly61.bin there.
+   The full path shown in VitaShell must be ux0:data/poly61/poly61.bin
+   The file should be 26,882,716 bytes.
+5. Copy Polybius-1.0-FullTap.vpk to the memory card's download folder.
+   Create it if needed. Eject the drive safely if using USB. In VitaShell
+   open ux0:download/, select the VPK and confirm installation.
+6. Open Polybius 6.1 from the Vita home screen. Tap the teal logo. Choose
+   options, then press Cross to continue. Wait for the title. Tap START once,
+   release it and press Cross to play.
+
+LEFT/RIGHT orbit, UP/DOWN move in and out, CROSS fires. R pauses. On the
+pause screen use D-pad Left/Right to switch rotation, Square for width,
+Triangle for reduced flashing, Cross to save and resume, Circle to quit.
+
+NEED HELP?
+Press L during a problem. Copy ux0:data/poly61/runtime.log before restarting.
+Open https://github.com/Pathz0rum/polybius-vita/issues/new/choose
+Do not upload the original game ZIP, generated listing or poly61.bin.
