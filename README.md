@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="POLYBIUS" width="483">
+  <img src="docs/polybius-256x54.png" alt="POLYBIUS" width="483" height="102">
 </p>
 
 <h1 align="center">Polybius for PlayStation Vita</h1>
