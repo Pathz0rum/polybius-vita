@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0"><b>Download v1.0</b></a> ·
+  <a href="https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0.1"><b>Download v1.0.1</b></a> ·
   <a href="#installation">Install</a> ·
   <a href="#controls">Controls</a> ·
   <a href="#updating">Update</a> ·
@@ -39,11 +39,11 @@ The default **Ship** setting sends your ship around the base. Choose **Screen** 
 
 You need a homebrew-enabled Vita with VitaShell, a computer with Python 3.9 or newer, and the original [Polybius 6.1 Windows ZIP](https://www.indiexpo.net/en/games/polybius). Leave the game ZIP intact.
 
-**Easy Windows setup** - [Download the setup kit](https://github.com/Pathz0rum/polybius-vita/releases/download/v1.0/Polybius-Vita-1.0-Setup.zip), extract it and drag the original game ZIP onto `Import-Windows.cmd`. After it reports success, go to step 3.
+**Easy Windows setup** - [Download the setup kit](https://github.com/Pathz0rum/polybius-vita/releases/download/v1.0.1/Polybius-Vita-1.0.1-Setup.zip), extract it and drag the original game ZIP onto `Import-Windows.cmd`. After it reports success, go to step 3.
 
 ### Manual setup
 
-1. Download [Polybius-1.0-FullTap.vpk](https://github.com/Pathz0rum/polybius-vita/releases/download/v1.0/Polybius-1.0-FullTap.vpk) and [import61.py](https://github.com/Pathz0rum/polybius-vita/releases/download/v1.0/import61.py). Put the importer beside `POLYBIUS_v6-1.zip`.
+1. Download [Polybius-1.0.1-FullTap.vpk](https://github.com/Pathz0rum/polybius-vita/releases/download/v1.0.1/Polybius-1.0.1-FullTap.vpk) and [import61.py](https://github.com/Pathz0rum/polybius-vita/releases/download/v1.0.1/import61.py). Put the importer beside `POLYBIUS_v6-1.zip`.
 2. Open a terminal in that folder. Run the command below. On macOS or Linux, use `python3` if needed.
 
    ```sh
@@ -52,7 +52,7 @@ You need a homebrew-enabled Vita with VitaShell, a computer with Python 3.9 or n
 
 3. Wait for `Imported 46659 words 13834 instructions`. Create `ux0:data/poly61/` in VitaShell and copy **only** `private/poly61.bin` into it. Keep the generated listing on your computer.
 4. Transfer the VPK to `ux0:download/`, select it in VitaShell and confirm installation. You can delete the installer afterward.
-5. Open **Polybius 6.1** from the home screen and tap the teal logo. Choose your options and press **✕**. Wait for the game logo, tap **START** once, release it, then press **✕** to play.
+5. Open **Polybius** from the home screen and tap the teal logo. Choose your options and press **✕**. Wait for the game logo, tap **START** once, release it, then press **✕** to play.
 
 ```text
 ux0:data/
@@ -90,7 +90,7 @@ In Diagnostics, use **↑ ↓** to move through entries, **← →** to change v
 2. Install the [latest VPK](https://github.com/Pathz0rum/polybius-vita/releases/latest) over the existing bubble with VitaShell. Leave the data directory in place.
 3. Start the game and check your settings. Older two-byte preferences retain the display options and default to Ship rotation.
 
-The port release is **1.0**, the original game is **6.1**, and the Vita package reports **01.07** so it can update earlier builds. The title ID is `PLYS00601`.
+The port release is **1.0.1**, the original game is **6.1**, and the Vita package reports **01.08** so it can update earlier builds. The title ID is `PLYS00601`.
 
 ## Uninstalling
 

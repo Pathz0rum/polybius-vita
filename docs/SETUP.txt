@@ -1,11 +1,11 @@
-POLYBIUS FOR PS VITA    /    STABLE 1.0
-https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0
+POLYBIUS FOR PS VITA    /    STABLE 1.0.1
+https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0.1
 
 Rapid flashing, moving patterns and sudden sounds. Triangle toggles reduced
 flashing before the game starts. It cannot eliminate all risk.
 
 ALREADY PLAYING AN EARLIER BUILD?
-Back up ux0:data/poly61/ to your computer. Install Polybius-1.0-FullTap.vpk
+Back up ux0:data/poly61/ to your computer. Install Polybius-1.0.1-FullTap.vpk
 with VitaShell over the existing app. Keep the data folder. No new import needed.
 
 FIRST INSTALL
@@ -22,10 +22,10 @@ FIRST INSTALL
    Create a folder named poly61 inside data. Copy private/poly61.bin there.
    The full path shown in VitaShell must be ux0:data/poly61/poly61.bin
    The file should be 26,882,716 bytes.
-5. Copy Polybius-1.0-FullTap.vpk to the memory card's download folder.
+5. Copy Polybius-1.0.1-FullTap.vpk to the memory card's download folder.
    Create it if needed. Eject the drive safely if using USB. In VitaShell
    open ux0:download/, select the VPK and confirm installation.
-6. Open Polybius 6.1 from the Vita home screen. Tap the teal logo. Choose
+6. Open Polybius from the Vita home screen. Tap the teal logo. Choose
    options, then press Cross to continue. Wait for the title. Tap START once,
    release it and press Cross to play.
 

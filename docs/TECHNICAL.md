@@ -2,7 +2,7 @@
 
 ## Release status
 
-The stable 1.0 package uses the Build 4 ARM executable with the FullTap LiveArea. The same executable logs its internal build number, 4. Vita package 01.07 updates the earlier builds. The game reports version 6.1.
+The stable 1.0.1 package uses the Build 4 ARM executable with the FullTap LiveArea. The same executable logs its internal build number, 4. Vita package 01.08 updates the earlier builds. The game reports version 6.1.
 
 - **Host** - The stock archive imported successfully. All seven command-line modes passed, including a controls-only run to level 2 at tick 5,775 with 29,200 points. Rotation tests covered new and old preferences, mode changes, persistence and Diagnostics saves.
 - **Package** - A clean build matched every file inside the selected VPK byte for byte. The release asset is the original FullTap VPK.

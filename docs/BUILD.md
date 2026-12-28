@@ -1,6 +1,6 @@
 # Building for Vita
 
-The [stable VPK](https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0) is ready to install. Building is optional. The executable builds without the original game data.
+The [stable VPK](https://github.com/Pathz0rum/polybius-vita/releases/tag/v1.0.1) is ready to install. Building is optional. The executable builds without the original game data.
 
 ## Windows and PowerShell
 
@@ -13,7 +13,7 @@ $env:VITASDK = "C:\vitasdk"
 .\build.ps1
 ```
 
-The installable file is `Polybius-1.0-FullTap.vpk` beside the script. Intermediate files go into `build/`. The reference compiler was GCC 15.2.0 with VitaSDK headers a3f08aef and vita-toolchain e0295b43. See [installation](../README.md#installation) for data import.
+The installable file is `Polybius-1.0.1-FullTap.vpk` beside the script. Intermediate files go into `build/`. The reference compiler was GCC 15.2.0 with VitaSDK headers a3f08aef and vita-toolchain e0295b43. See [installation](../README.md#installation) for data import.
 
 ## Console tests
 
