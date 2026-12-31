@@ -18,6 +18,12 @@
   <a href="docs/SUPPORT.md">Report a problem</a>
 </p>
 
+<p align="center">
+  <a href="https://discord.gg/AaXA2N4ADt">
+    <img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord server" />
+  </a>
+</p>
+
 > [!IMPORTANT]
 > **AI disclosure** — The project maintainer credits **GPT-6.3 Astra** with creating the entire Vita port, including its runtime, importer, build tools and documentation. Rogue Synapse created the original game. The maintainer supplied the LiveArea artwork and tested builds on a physical Vita.
 
